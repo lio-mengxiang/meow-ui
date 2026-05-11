@@ -1,0 +1,1 @@
+"use client";"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const s=require("react");function n(l){const[e,o]=s.useState({value:l,resolve:t=>{}});return s.useEffect(()=>{e.resolve(e.value)},[e]),[e.value,t=>new Promise(a=>{o(i=>{let u=t;return typeof t=="function"&&(u=t(i.value)),{value:u,resolve:a}})})]}exports.useStateWithPromise=n;

@@ -1,0 +1,1 @@
+"use client";"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const n=require("react"),e=n.createContext(null),o=()=>{const t=n.useContext(e);if(!t)throw new Error("InputTag components must be used within <InputTag.Root>");return t};exports.InputTagInnerContext=e;exports.useInputInnerTagContext=o;

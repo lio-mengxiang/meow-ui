@@ -1,0 +1,1 @@
+"use strict";Object.defineProperties(exports,{__esModule:{value:!0},[Symbol.toStringTag]:{value:"Module"}});const i=require("./getBoundingClientRect.js");function o(t){const e=i.getBoundingClientRect(t);return{x:t.offsetLeft,y:t.offsetTop,width:e.width,height:e.height}}exports.default=o;

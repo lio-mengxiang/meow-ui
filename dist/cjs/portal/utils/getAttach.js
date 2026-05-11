@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});function n(t){let e;return typeof t=="string"?(e=document.querySelector(t),e):typeof t=="object"&&t instanceof window.HTMLElement?(e=t,e):(e==null?void 0:e.nodeType)===1?e:document.body}exports.getAttach=n;

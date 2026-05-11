@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const o=require("./anchor.js"),n=require("./link.js"),t=require("./context.js"),e={Root:o.Anchor,Link:n.AnchorLink,Context:t.AnchorContext};exports.Anchor=e;

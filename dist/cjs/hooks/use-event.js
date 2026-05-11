@@ -1,0 +1,1 @@
+"use client";"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const n=require("react");function c(u){const e=n.useRef(null);return e.current=u,n.useCallback(((...r)=>{var t;return(t=e.current)==null?void 0:t.call(e,...r)}),[])}exports.useEvent=c;

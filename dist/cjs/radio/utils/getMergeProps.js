@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});function l({props:e,context:r}){const d={...e};return r.group&&(d.checked=r.value===e.value,d.disabled=!!(r.disabled||e.disabled),d.readonly=!!(r.readonly||e.readonly)),d}exports.getMergeProps=l;

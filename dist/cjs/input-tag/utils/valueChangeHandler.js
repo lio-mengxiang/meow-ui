@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});function c({disabled:t,readOnly:l,setValue:u,value:e,onChange:r,labelInValue:i,reason:a}){t||l||(u(e),r==null||r(i?e:e.map(d=>d.value),a))}exports.valueChangeHandler=c;

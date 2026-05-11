@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});function n(e){const{overflow:o,overflowX:t,overflowY:l,display:r}=getComputedStyle(e);return/auto|scroll|overlay|hidden|clip/.test(o+l+t)&&!["contents"].includes(r)}exports.isScrollParent=n;

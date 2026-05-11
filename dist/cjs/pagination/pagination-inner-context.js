@@ -1,0 +1,1 @@
+"use client";"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const t=require("react"),e=t.createContext(null),o=()=>{const n=t.useContext(e);if(!n)throw new Error("Pagination components must be used within <Pagination.Root>");return n};exports.PaginationInnerContext=e;exports.usePaginationInnerContext=o;

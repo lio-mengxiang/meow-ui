@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const e=require("../../utils/is.js");function r(a){return e.isArray(a)?a.map(l=>e.isObject(l)?{...l,label:"label"in l?l.label:l.value,value:l.value,closable:l.disabled}:{label:l,value:l}):[]}exports.formatValue=r;

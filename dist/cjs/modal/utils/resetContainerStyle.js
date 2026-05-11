@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const u=({needResetContainerStyle:e,container:t,originContainerStyle:r})=>{if(e.current&&t){const c=r.current;Object.keys(c).forEach(s=>t.style[s]=c[s])}e.current=!1,r.current={}};exports.resetContainerStyle=u;

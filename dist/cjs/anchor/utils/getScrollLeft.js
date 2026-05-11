@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const o=t=>(t===void 0&&(t=window),t&&(t===window?Math.ceil(window.pageXOffset||window.scrollX):t.scrollLeft)||0);exports.getScrollLeft=o;

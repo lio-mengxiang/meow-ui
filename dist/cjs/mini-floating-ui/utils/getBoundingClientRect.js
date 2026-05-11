@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});function g(c){const t=c.getBoundingClientRect(),e=t.left,n=t.top,o=t.width,i=t.height;return{width:o,height:i,top:n,right:e+o,bottom:n+i,left:e,x:e,y:n}}exports.getBoundingClientRect=g;

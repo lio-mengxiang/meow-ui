@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const u=require("react");function s(...t){return u.useCallback(o=>{t.forEach(e=>{typeof e=="function"?e(o):e!=null&&(e.current=o)})},t)}exports.useComposedRefs=s;

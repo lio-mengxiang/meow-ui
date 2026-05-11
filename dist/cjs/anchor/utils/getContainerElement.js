@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const t=require("../../utils/is.js");function n(e){return t.isWindow(e)?document.documentElement||document.body:e}exports.getContainerElement=n;

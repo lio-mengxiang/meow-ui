@@ -1,0 +1,1 @@
+"use client";"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const r=require("react"),l=require("react-dom"),s=require("./utils/getAttach.js"),u=n=>{const{attach:t,children:c}=n,[e,a]=r.useState(null);return r.useEffect(()=>{const o=s.getAttach(t);a(o)},[t]),e?l.createPortal(c,e):null};exports.Portal=u;

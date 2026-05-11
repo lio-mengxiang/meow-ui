@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});function t(){const o=window.pageXOffset,e=window.pageYOffset;return{scrollLeft:o,scrollTop:e}}exports.getWindowScroll=t;

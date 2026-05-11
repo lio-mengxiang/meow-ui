@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});let t=0;function r(e){return e.id?e.id:(t=(t+1)%1001,Date.now().toString(36)+Math.random().toString(36).slice(2)+t)}exports.getId=r;

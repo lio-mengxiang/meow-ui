@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const e=require("react/jsx-runtime"),i=require("./pagination-page-turning.js"),t=require("../../constants.js");function r(n){return e.jsx(i.PaginationPageTurning,{...n,type:t.PREV})}exports.PaginationPrevious=r;

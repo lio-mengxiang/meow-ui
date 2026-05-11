@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const t=require("./getNodeName.js");function n(e){return["table","td","th"].indexOf(t.getNodeName(e))>=0}exports.isTableElement=n;

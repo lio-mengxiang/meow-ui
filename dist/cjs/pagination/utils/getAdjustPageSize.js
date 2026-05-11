@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const t=require("../constants.js");function r(e){return e&&e.length?e[0]:t.DEFAULT_PAGE_SIZE}exports.getAdjustPageSize=r;

@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const i=require("react/jsx-runtime"),s=require("react"),u=require("./icon.js");function a(e){const{paths:r,iconProps:o={},viewBox:t="0 0 48 48"}=e;return s.forwardRef((c,n)=>i.jsx(u.Icon,{ref:n,viewBox:t,...o,...c,children:r}))}exports.createIcon=a;

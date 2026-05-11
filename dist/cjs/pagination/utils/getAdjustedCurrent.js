@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const u=require("./getAllPages.js");function g(r,n,t){const e=u.getAllPages(r,n);return e<1?1:t>e?e:t}exports.getAdjustedCurrent=g;

@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});function n(i){const o=i.reduce((t,e)=>{const a=t[e.name];return t[e.name]=a?{...a,...e,options:{...a.options,...e.options},data:{...a.data,...e.data}}:e,t},{});return Object.keys(o).map(t=>o[t])}exports.mergeByName=n;

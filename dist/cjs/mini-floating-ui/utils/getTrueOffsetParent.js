@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const t=require("./isHTMLElement.js");function r(e){return!t.isHTMLElement(e)||getComputedStyle(e).position==="fixed"?null:e.offsetParent}exports.getTrueOffsetParent=r;

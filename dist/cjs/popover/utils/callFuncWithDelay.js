@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});function c({visibleTimer:e,delay:t,callback:u}){t?(clearTimeout(e.current),e.current=setTimeout(u,t)):u()}exports.callFuncWithDelay=c;

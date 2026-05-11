@@ -1,0 +1,1 @@
+"use client";"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const i=require("react");function u(e,r){i.useEffect(()=>{if(!e)return;const s=new ResizeObserver(t=>{r(e,t[0])});return s.observe(e),()=>{s.disconnect()}},[e,r])}exports.useResizeObserver=u;

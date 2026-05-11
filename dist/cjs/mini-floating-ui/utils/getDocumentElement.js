@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const t=require("./isElement.js");function n(e){return((t.isElement(e)?e.ownerDocument:e.document)||window.document).documentElement}exports.getDocumentElement=n;

@@ -1,0 +1,1 @@
+"use strict";Object.defineProperties(exports,{__esModule:{value:!0},[Symbol.toStringTag]:{value:"Module"}});const r=require("../utils/computeOffsets.js");function f({state:e,name:t}){e.modifiersData[t]=r.computeOffsets({reference:e.rects.reference,element:e.rects.popper,placement:e.placement})}const p={name:"popperOffsets",fn:f,data:{}};exports.default=p;

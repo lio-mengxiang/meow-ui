@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const e=require("./context.js"),o=require("./group.js"),c=require("./checkbox.js"),t=require("./icon-check.js"),r={CheckboxContext:e.CheckboxContext,Root:c.Checkbox,IconCheck:t.default,Group:o.Group};exports.Checkbox=r;

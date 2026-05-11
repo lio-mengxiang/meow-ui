@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const i=require("./findNode.js"),n=require("../../utils/is.js");function o(e){return n.isString(e)?i.findNode(document,e):e||window}exports.getContainer=o;

@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const i=require("../../utils/is.js");function n(r,e){let t;return r!==null&&!i.isUndefined(r)&&!i.isString(r)?t=String(r):t=r||"",e?t.slice(0,e):t}exports.formatValue=n;

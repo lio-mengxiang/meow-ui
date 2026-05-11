@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const s=require("./is-empty-value.js"),t=require("../../utils/is.js");function o(r,e,n){return n&&(e?r=Array.isArray(r)?r.map(i=>t.isObject(i)&&"value"in i?i.value:i):r:r=t.isObject(r)&&"value"in r?r.value:r),s.isEmptyValue(r,e)?e?[]:void 0:r}exports.getValidValue=o;

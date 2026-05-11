@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const e=require("react/jsx-runtime"),c=require("../createIcon.js"),r=c.createIcon({iconProps:{useFillCurrentColor:!0},paths:e.jsxs(e.Fragment,{children:[e.jsx("circle",{cx:"12",cy:"24",r:"3"}),e.jsx("circle",{cx:"24",cy:"24",r:"3"}),e.jsx("circle",{cx:"36",cy:"24",r:"3"})]})});exports.IconMoreFill=r;

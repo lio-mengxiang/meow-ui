@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const t=require("./getHTMLElementScroll.js"),r=require("./getWindowScroll.js"),l=require("./isHTMLElement.js");function o(e){return e===window||!l.isHTMLElement(e)?r.getWindowScroll():t.getHTMLElementScroll(e)}exports.getNodeScroll=o;

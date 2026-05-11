@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});function t(r){return r.current&&typeof r.current=="object"&&"dom"in r.current?r.current.dom:r.current}exports.getRefDom=t;

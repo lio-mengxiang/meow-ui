@@ -1,0 +1,1 @@
+"use client";"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const t=require("react/jsx-runtime"),u=require("../input-tag/index.js"),i=({renderTag:e})=>t.jsx(u.InputTag.Tag,{renderTag:e});exports.SelectMultiTag=i;

@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const t=require("./getNodeName.js"),r=require("./getDocumentElement.js");function o(e){return t.getNodeName(e)==="html"?e:e.parentNode||r.getDocumentElement(e)}exports.getParentNode=o;

@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const i=require("./findById.js");function n(e,d){var t;return(t=i.findById(e,d))==null?void 0:t.id}exports.getToastId=n;

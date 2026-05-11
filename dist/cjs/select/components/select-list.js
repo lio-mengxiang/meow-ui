@@ -1,0 +1,1 @@
+"use client";"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const n=require("react/jsx-runtime"),o=require("../inner-context.js");function s({children:e}){const{childrenList:t}=o.useSelectInnerContext();return n.jsx(n.Fragment,{children:t.length>0?t.map((i,r)=>typeof e=="function"?e(i,r):e):null})}exports.SelectList=s;

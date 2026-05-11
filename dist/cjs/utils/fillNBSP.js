@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const r=require("./is.js");function t(e){return r.isString(e)?e.replace(/(\s{2,})|(\s+)$/g,i=>" ".repeat(i.length)):e}exports.fillNBSP=t;

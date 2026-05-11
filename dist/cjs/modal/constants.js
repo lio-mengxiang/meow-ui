@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const i={initial:{scale:.96,opacity:0},animate:{scale:1,opacity:1},exit:{scale:.96,opacity:0}},t={initial:{opacity:0},animate:{opacity:.3},exit:{opacity:0}},a={duration:.1},o={duration:.1};exports.duration1=a;exports.duration2=o;exports.maskAnimation=t;exports.modalAnimation=i;

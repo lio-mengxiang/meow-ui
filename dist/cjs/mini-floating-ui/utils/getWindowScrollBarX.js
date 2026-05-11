@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const t=require("./getBoundingClientRect.js"),n=require("./getDocumentElement.js"),o=require("./getWindowScroll.js");function r(e){return t.getBoundingClientRect(n.getDocumentElement(e)).left+o.getWindowScroll().scrollLeft}exports.getWindowScrollBarX=r;

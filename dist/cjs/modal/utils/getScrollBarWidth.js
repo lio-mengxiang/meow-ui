@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const e=t=>t.tagName==="BODY"?window.innerWidth-(document.body.clientWidth||document.documentElement.clientWidth):t.offsetWidth-t.clientWidth;exports.getScrollBarWidth=e;

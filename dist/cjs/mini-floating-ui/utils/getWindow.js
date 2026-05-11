@@ -1,0 +1,1 @@
+"use strict";Object.defineProperties(exports,{__esModule:{value:!0},[Symbol.toStringTag]:{value:"Module"}});function i(e){if(e==null)return window;if(e.toString()!=="[object Window]"){const{ownerDocument:t}=e;return t&&t.defaultView||window}return e}exports.default=i;

@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});function f({targetId:i,linkMap:c,wrapperRef:u,currentId:t,setCurrentId:s,onChange:e}){if(!i||!u.current)return;c.current.get(i)&&i!==t&&s(i).then(()=>{e==null||e(i,t)})}exports.setActiveLink=f;

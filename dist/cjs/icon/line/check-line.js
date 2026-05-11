@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const e=require("react/jsx-runtime"),r=require("../createIcon.js"),o=r.createIcon({iconProps:{useStrokeCurrentColor:!0},paths:e.jsx(e.Fragment,{children:e.jsx("path",{d:"M43 11L16.875 37L5 25.1818",strokeWidth:"4",strokeLinecap:"round",strokeLinejoin:"round"})})});exports.IconCheckLine=o;

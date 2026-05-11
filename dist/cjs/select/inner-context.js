@@ -1,0 +1,1 @@
+"use client";"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const t=require("react"),n=t.createContext(null),o=()=>{const e=t.useContext(n);if(!e)throw new Error("Select components must be used within <Select.Root>");return e};exports.SelectInnerContext=n;exports.useSelectInnerContext=o;

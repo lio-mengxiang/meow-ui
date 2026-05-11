@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});function i(e,l){let t=null;const o=(...n)=>{t||(t=setTimeout(()=>{t=null,e(...n)},l))};return o.cancel=()=>{t&&(clearTimeout(t),t=null)},o}function u(e,l){let t=0;return(...n)=>{const r=Date.now();r-t>l&&(e(...n),t=r)}}exports.leadingThrottle=u;exports.trailingThrottle=i;
